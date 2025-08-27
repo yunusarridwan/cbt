@@ -1,0 +1,33 @@
+# Dependencies managed by Composer
+/vendor/
+composer.phar
+
+# IDE configuration files
+/.vscode/
+
+# Environment variables file
+# Jangan pernah menyimpan data sensitif (seperti password database) di Git
+.env
+/app/config/config.php
+
+# Log files
+# Abaikan file log yang dibuat oleh aplikasi
+*.log
+/logs/
+
+# User-uploaded files
+# Folder ini berisi file yang di-upload oleh pengguna saat aplikasi berjalan
+/public/uploads/
+/public/img/logo/*
+
+# Anda bisa memaksa untuk menyertakan logo default jika ada
+!/public/img/logo/default.png
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# File catatan atau sementara
+# File-file ini biasanya tidak diperlukan oleh anggota tim lain
+CRUD_Ruang_Ujian.txt
+struktur_folder.txt

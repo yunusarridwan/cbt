@@ -1,0 +1,24 @@
+{
+    "name": "lenovo/cbt",
+    "type": "project",
+    "require-dev": {
+        "guzzlehttp/guzzle": "^7.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "Lenovo\\Cbt\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "hanalikaproject",
+            "email": "hanalikaproject@gmail.com"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^4.3",
+        "google/apiclient": "^2.0",
+        "google/apiclient-services": "^0.398.0",
+        "dompdf/dompdf": "^3.1"
+    }
+}

@@ -1,0 +1,13 @@
+RewriteEngine On
+RewriteBase /cbt/
+
+# Izinkan akses langsung ke file dan folder dalam /public/
+RewriteCond %{REQUEST_URI} ^/cbt-ci/public/
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Jika bukan file atau folder, arahkan ke public/index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ public/index.php?page=$1 [L,QSA]
